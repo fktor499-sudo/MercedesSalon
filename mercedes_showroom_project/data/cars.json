@@ -1,0 +1,122 @@
+[
+  {
+    "id": "s-class-2024",
+    "category": "sedan",
+    "name": "Mercedes S-Class 2024",
+    "price": 170000,
+    "power": 496,
+    "acceleration": 4.4,
+    "img": "images/s-class-official.jpg",
+    "description": "Luxury flagship sedan with cutting-edge technology and premium interior."
+  },
+  {
+    "id": "e-class-2024",
+    "category": "sedan",
+    "name": "Mercedes E-Class 2024",
+    "price": 65000,
+    "power": 255,
+    "acceleration": 6.3,
+    "img": "images/e-class-official.jpg",
+    "description": "Comfortable executive sedan with modern amenities."
+  },
+  {
+    "id": "c-class-2024",
+    "category": "sedan",
+    "name": "Mercedes C-Class 2024",
+    "price": 42000,
+    "power": 197,
+    "acceleration": 7.1,
+    "img": "images/c-class-official.jpg",
+    "description": "Accessible premium sedan for daily driving."
+  },
+  {
+    "id": "amg-gt",
+    "category": "sport",
+    "name": "Mercedes-AMG GT",
+    "price": 150000,
+    "power": 577,
+    "acceleration": 3.6,
+    "img": "images/amg-gt-official.jpg",
+    "description": "High-performance sports car with race-bred engineering and exquisite design."
+  },
+  {
+    "id": "sl-2024",
+    "category": "sport",
+    "name": "Mercedes SL 2024",
+    "price": 130000,
+    "power": 429,
+    "acceleration": 4.8,
+    "img": "images/sl-class-official.jpg",
+    "description": "Convertible grand tourer with luxury features."
+  },
+  {
+    "id": "a45",
+    "category": "sport",
+    "name": "Mercedes A45 AMG",
+    "price": 60000,
+    "power": 416,
+    "acceleration": 4.0,
+    "img": "images/a45-official.jpg",
+    "description": "Hot hatch delivering exceptional power and handling."
+  },
+  {
+    "id": "gle-2024",
+    "category": "suv",
+    "name": "Mercedes GLE 2024",
+    "price": 72000,
+    "power": 362,
+    "acceleration": 6.6,
+    "img": "images/gle-official.jpg",
+    "description": "Versatile SUV for family and travel."
+  },
+  {
+    "id": "gle-coupe",
+    "category": "suv",
+    "name": "Mercedes GLE Coupe",
+    "price": 78000,
+    "power": 429,
+    "acceleration": 5.9,
+    "img": "images/gle-coupe-official.jpg",
+    "description": "Stylish coupe-SUV with premium options."
+  },
+  {
+    "id": "g-class",
+    "category": "suv",
+    "name": "Mercedes G-Class",
+    "price": 140000,
+    "power": 416,
+    "acceleration": 5.6,
+    "img": "images/g-class-official.jpg",
+    "description": "Iconic luxury off-roader with premium finish."
+  },
+  {
+    "id": "a180",
+    "category": "compact",
+    "name": "Mercedes A 180",
+    "price": 25000,
+    "power": 109,
+    "acceleration": 10.8,
+    "img": "images/a180-official.jpg",
+    "description": "Efficient urban hatchback."
+  },
+  {
+    "id": "b-200",
+    "category": "compact",
+    "name": "Mercedes B 200",
+    "price": 30000,
+    "power": 150,
+    "acceleration": 8.9,
+    "img": "images/b200-official.jpg",
+    "description": "Practical family compact MPV."
+  },
+  {
+    "id": "cla-2024",
+    "category": "compact",
+    "name": "Mercedes CLA 2024",
+    "price": 35000,
+    "power": 190,
+    "acceleration": 7.5,
+    "img": "images/cla-official.jpg",
+    "description": "Stylish compact coupe-like sedan."
+  }
+]
